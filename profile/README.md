@@ -17,7 +17,7 @@
 >![PostgreSQl](https://shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 >![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 >
->##👥 Our Team
+>## 👥 Our Team
 >
 >| Role | Responsibility |
 >|------|----------------|
